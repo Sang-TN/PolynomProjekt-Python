@@ -1,7 +1,11 @@
-from raylibpy import *
-import random
+import pyray as rl
 
-screen_width = 800
-screen_height = 600
-init_window(screen_width, screen_height)
-set_target_fps(60)
+
+class Fenster:
+
+    PIXEL_PRO_EINHEIT = 40 
+
+    def __init__(self, polynom):
+        self.polynom = polynom
+        self.ableitung = polynom.ableitung()
+        self.nullstellen = polynom.nullstellen()
